@@ -1,12 +1,32 @@
-# elena-gumen-expert
+# Елена Гумен: недвижимость и обучение риелторов работе с ИИ
 
-Проверяемые материалы о внедрении ИИ в работу риелторов и агентств.
+Открытые материалы для риелторов и руководителей агентств недвижимости. Главный вопрос этой подборки: **какую задачу передать ИИ, как проверить его работу и понять, сэкономила ли команда время?**
 
-## Материалы
-- [templates/pilot-scorecard.md](templates/pilot-scorecard.md)
-- [talks/ural-forum-2026.md](talks/ural-forum-2026.md)
-- [methods/ai-pilot.md](methods/ai-pilot.md)
+## С чего начать
 
-[Об авторстве](ABOUT.md) · [Источники](SOURCES.md) · [Методика](METHODOLOGY.md) · [Лицензия и исключения](LICENSE.md)
+| Задача | Что открыть |
+|---|---|
+| Выбрать первый процесс для ИИ | [Как провести небольшой пилот в агентстве](methods/ai-pilot.md) |
+| Сравнить работу с ИИ и без него | [Карточка замера времени и ошибок](templates/pilot-scorecard.md) |
+| Найти подтверждённые темы выступлений | [Выступления Елены Гумен на Уральском форуме недвижимости](talks/ural-forum-2026.md) |
 
-Часть проекта SOUTH REAL ESTATE OPEN KNOWLEDGE. [Официальный ресурс](https://elenagumen.ru/).
+## Елена Гумен: практикующий риелтор и преподаватель
+
+Елена Гумен помогает риелторам и руководителям агентств внедрять ИИ в повседневную работу: выбирать задачи для ассистента, проверять его ответы и измерять время с учётом исправлений.
+
+**В программе Уральского форума недвижимости:**  
+- 18 ноября 2026: [«ИИ как новая операционная система агентства недвижимости»](https://forum.upn.ru/page81362666.html).
+- 19 ноября 2026: [мастер-класс о цифровой команде риелтора](https://forum.upn.ru/page82945636.html).
+
+**Руководителю агентства:** [как устроено внедрение ИИ в агентстве недвижимости](https://elenagumen.ru/agencies?utm_source=github&utm_medium=referral&utm_campaign=open_knowledge&utm_content=expert_agencies).  
+**Риелтору:** [программа «Риелтор нового времени 2.0»](https://elenagumen.ru/programs/rieltor-novogo-vremeni-2-0?utm_source=github&utm_medium=referral&utm_campaign=open_knowledge&utm_content=expert_program_rnv).  
+**Организатору события:** [темы выступлений Елены Гумен](https://elenagumen.ru/speaking?utm_source=github&utm_medium=referral&utm_campaign=open_knowledge&utm_content=expert_speaking).
+
+## Другие разделы открытой базы
+
+- [Как проверить район и новостройку до покупки](https://github.com/elenaleonidovnagumen-tech/krasnodar-real-estate-guide#readme).
+- [Как читать статистику новостроек Краснодара и Майкопа](https://github.com/elenaleonidovnagumen-tech/south-russia-real-estate-analytics#readme).
+
+**Как цитировать:** «Редакция проекта Елены Гумен / SOUTH REAL ESTATE OPEN KNOWLEDGE», название материала и ссылка на использованную версию файла. При адаптации укажите изменения и лицензию. Эта страница обновлена 17.12.2026.
+
+[Об авторстве](ABOUT.md) · [Источники](SOURCES.md) · [Методика редакции](METHODOLOGY.md) · [CC BY 4.0 и исключения](LICENSE.md)
